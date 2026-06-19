@@ -1,0 +1,14 @@
+{
+  "name": "Machine-Pro Equipamentos Automotivos",
+  "short_name": "Machine-Pro",
+  "description": "Elevadores automotivos e alinhadores 3D com tecnologia alemã, fabricados no Brasil.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "icons": [
+    { "src": "assets/logo.png", "sizes": "480x141", "type": "image/png", "purpose": "any" }
+  ]
+}

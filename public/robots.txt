@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://machineproequipamentos.com.br/sitemap.xml
